@@ -1,0 +1,36 @@
+/* Font Google: Plus Jakarta Sans (badan teks) & Inter (judul/heading) */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-inter: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-card-border: #E2E8F0;
+  --color-bg-light: #F8FAFC;
+  --color-accent: #4F46E5;
+}
+
+body {
+  background: var(--color-bg-light);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Latar belakang gambar halaman login dari URL internet */
+.login-bg {
+  background-image: url("https://images.unsplash.com/photo-1542751371-adc38448a05f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
